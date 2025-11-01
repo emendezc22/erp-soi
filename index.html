@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Implementación de ERP — Sistemas Operativos I</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🧩</div>
+        <div class="brand-text">
+          <strong>ERP | SO I</strong>
+          <span>Edwin Daniel Méndez Castro</span>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#erp-info">ERP</a>
+        <a href="#modulo">Módulo</a>
+        <a href="#mision">Misión</a>
+        <a href="#vision">Visión</a>
+        <a href="#conclusiones">Conclusiones</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Implementación de ERP en la Nube</h1>
+        <p>Proyecto individual de <strong>Sistemas Operativos I</strong> utilizando <strong>Odoo Online</strong> (Cloud / SaaS). Se documenta la instalación lógica, módulo implementado y el aprendizaje obtenido.</p>
+        <div class="hero-cta">
+          <a href="#erp-info" class="btn primary">Ver ERP</a>
+          <a href="#modulo" class="btn ghost">Ver Módulo</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="badge">Cloud</div>
+        <h3>Resumen</h3>
+        <ul>
+          <li>ERP: Odoo Online</li>
+          <li>Implementación: Cloud/SaaS</li>
+          <li>SO subyacente: Linux (gestionado por proveedor)</li>
+          <li>Acceso: Navegador web</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-gradient" aria-hidden="true"></div>
+  </section>
+
+  <main class="container">
+    <section id="erp-info" class="card fade-in">
+      <h2>Información del ERP Utilizado</h2>
+      <p>Para la implementación del ERP se utilizó <strong>Odoo Online</strong>, una plataforma en la nube que integra áreas de negocio mediante módulos. Se creó una base de datos para la empresa ficticia <strong>Integraciones Logísticas S.A.</strong> sin requerir instalación local.</p>
+
+      <div class="pillrow">
+        <span class="pill">Ventas</span>
+        <span class="pill">Facturación</span>
+        <span class="pill">Conversaciones</span>
+        <span class="pill">Tableros</span>
+        <span class="pill">Aplicaciones</span>
+        <span class="pill">Ajustes</span>
+      </div>
+
+      <div class="grid two">
+        <div class="card mini">
+          <h3>Características</h3>
+          <ul>
+            <li>Arquitectura modular y escalable</li>
+            <li>Interfaz web responsiva</li>
+            <li>Marketplace de apps</li>
+            <li>APIs para integración</li>
+          </ul>
+        </div>
+        <div class="card mini">
+          <h3>Ventajas Cloud</h3>
+          <ul>
+            <li>Sin instalación en el PC</li>
+            <li>Actualizaciones automáticas</li>
+            <li>Alta disponibilidad</li>
+            <li>Seguridad gestionada</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="modulo" class="card fade-in delay-1">
+      <h2>Objetivo del Módulo Implementado — Ventas</h2>
+      <p>Gestionar clientes, cotizaciones, pedidos y facturación para mejorar el control comercial y la trazabilidad.</p>
+      <div class="grid three">
+        <div class="feature">
+          <div class="icon">👤</div>
+          <h4>Clientes</h4>
+          <p>Registro de contactos y segmentación básica.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🧾</div>
+          <h4>Cotizaciones</h4>
+          <p>Presupuestos convertibles a pedidos con un clic.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">💳</div>
+          <h4>Facturación</h4>
+          <p>Emisión y seguimiento de estados de pago.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mision" class="card fade-in delay-2">
+      <h2>Misión</h2>
+      <p>Facilitar la gestión empresarial con herramientas integradas que automaticen procesos administrativos y operativos para aumentar la eficiencia.</p>
+    </section>
+
+    <section id="vision" class="card fade-in delay-3">
+      <h2>Visión</h2>
+      <p>Consolidar soluciones ERP en la nube accesibles, seguras y escalables que apoyen la toma de decisiones y el crecimiento sostenible.</p>
+    </section>
+
+    <section id="conclusiones" class="card fade-in delay-4">
+      <h2>Conclusiones</h2>
+      <ul>
+        <li>La nube simplifica la puesta en marcha: no requiere instalación local.</li>
+        <li>El enfoque modular permite activar solo lo necesario (Ventas).</li>
+        <li>Relación ERP–SO: el proveedor abstrae Linux/servicios y el usuario opera desde el navegador.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Edwin Daniel Méndez Castro — Sistemas Operativos I</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        if(id && id.length > 1){
+          e.preventDefault();
+          document.querySelector(id).scrollIntoView({behavior:'smooth'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
